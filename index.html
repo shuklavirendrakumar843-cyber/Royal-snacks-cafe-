@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Royal Snacks Café</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        header {
+            background: #ff6b35;
+            padding: 15px;
+            text-align: center;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            margin: 10px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        section {
+            display: none;
+            padding: 30px;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        h1 {
+            color: #ff6b35;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #ff6b35;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Royal Snacks Café</h2>
+    <nav>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About</a>
+        <a onclick="showPage('menu')">Menu</a>
+        <a onclick="showPage('contact')">Contact</a>
+        <a onclick="showPage('reviews')">Reviews</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+    <h1>Taste that makes you happy 😋</h1>
+    <p>Welcome to Royal Snacks Café – Fresh, Fast & Delicious food in Bhopal.</p>
+    <a class="button" onclick="showPage('menu')">View Menu</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>About Us</h1>
+    <div class="card">
+        <p>We are a small café in Bhopal serving fresh snacks since 2022.</p>
+        <p>We are known for fast service and tasty food.</p>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h1>Our Menu</h1>
+    <div class="card">Veg Burger – ₹60</div>
+    <div class="card">Cheese Sandwich – ₹50</div>
+    <div class="card">French Fries – ₹80</div>
+    <div class="card">Cold Coffee – ₹70</div>
+    <div class="card">Maggie – ₹40</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h1>Contact Us</h1>
+    <div class="card">
+        <p><b>Phone:</b> +91 98765 43210</p>
+    </div>
+    <div class="card">
+        <p><b>Address:</b> New Market, Bhopal</p>
+    </div>
+    <div class="card">
+        <a class="button" href="#">Order on WhatsApp</a>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+    <h1>Customer Reviews</h1>
+    <div class="card">“Best café in my area!” – Rahul</div>
+    <div class="card">“Very tasty food and cheap prices” – Sneha</div>
+    <div class="card">“Fast service, loved it!” – Aakash</div>
+</section>
+
+<script>
+    function showPage(page) {
+        let sections = document.querySelectorAll("section");
+        sections.forEach(sec => sec.classList.remove("active"));
+        document.getElementById(page).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
